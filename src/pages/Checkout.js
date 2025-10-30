@@ -54,7 +54,7 @@ const Checkout = () => {
     setError('');
 
     // --- WhatsApp message block with attractive formatting/delivery fee logic ---
-    const waPhone = "919805189494";
+    const waPhone = "918847306427";
     const deliveryThreshold = 1000;
     const deliveryCharge = 150;
     const isDeliveryCharged = total < deliveryThreshold;

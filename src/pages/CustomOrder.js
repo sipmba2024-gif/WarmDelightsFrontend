@@ -33,7 +33,7 @@ const CustomOrder = () => {
     setError('');
 
     // ---- WhatsApp redirect here, IMMEDIATE after submit ----
-    const adminWhatsApp = "919805189494";
+    const adminWhatsApp = "918847306427";
     const waMessage = encodeURIComponent(
       `Custom Order Request:\nName: ${formData.name}\nPhone: ${formData.phone}\nEmail: ${formData.email}\nSize: ${formData.size}\nFlavor: ${formData.flavor}\nNotes: ${formData.designNotes}`
     );
